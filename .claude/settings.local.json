@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find 'C:\\\\Users\\\\Dhruv Agrawal\\\\OneDrive\\\\Desktop\\\\ai project\\\\caselaw discovery' -name *.json -o -name *.jsonl -o -name *.csv)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
